@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment & secrets
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, checkpoints & model artifacts
+data/raw/
+data/processed/
+outputs/
+models/
+checkpoints/
+logs/
+*.safetensors
+*.bin
+*.pt
+
+# Experiment tracking
+wandb/
+mlruns/

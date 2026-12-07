@@ -1,0 +1,52 @@
+[project]
+name = "e-commerce"
+version = "0.1.0"
+description = "E-Commerce Customer Support AI Chatbot using Qwen2.5-1.5B-Instruct, LoRA, QLoRA, and vLLM"
+authors = [
+    { name = "Omar Farouk EL FILALI", email = "omarelfiie2007@gmail.com" }
+]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=4.46.0",
+    "datasets>=3.0.0",
+    "accelerate>=1.0.0",
+    "peft>=0.13.0",
+    "trl>=0.12.0",
+    "bitsandbytes>=0.44.0",
+    "huggingface-hub>=0.26.0",
+    "safetensors>=0.4.5",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0,<2.3.0",
+    "scikit-learn>=1.5.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+    "evaluate>=0.4.3",
+    "rouge-score>=0.1.2",
+    "sacrebleu>=2.4.0",
+    "bert-score>=0.3.13",
+    "nltk>=3.9.0",
+    "tqdm>=4.66.0",
+    "python-dotenv>=1.0.1",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "openai>=1.55.0",
+    "requests>=2.32.0",
+    "ipykernel>=6.29.5",
+    "jupyter>=1.1.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[project.scripts]
+e-commerce = "e_commerce:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
