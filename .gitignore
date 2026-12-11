@@ -17,8 +17,7 @@ wheels/
 .ipynb_checkpoints/
 
 # Data, checkpoints & model artifacts
-data/raw/
-data/processed/
+data/
 outputs/
 models/
 checkpoints/
